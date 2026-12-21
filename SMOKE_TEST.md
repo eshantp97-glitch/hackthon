@@ -1,0 +1,1 @@
+Start the app with `uvicorn app:app --reload`, then run `python smoke_test.py` in another terminal. It checks health, scholarships, matching, checklist, chat fallback, and ticket creation/tracking using synthetic demo data.
